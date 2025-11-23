@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bedtime Story Generator</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+
+<div class="moon"></div>
+
+
+<h1>✨ Bedtime Story Generator ✨</h1>
+
+
+<div class="container">
+
+
+    <label for="childName">Child's Name:</label>
+    <input id="childName" type="text" placeholder="Ex: Emma">
+
+
+    <label for="childAge">Child's Age:</label>
+    <input id="childAge" type="number" min="1" max="12">
+
+
+    <label for="storyTheme">Story Theme:</label>
+    <select id="storyTheme">
+        <option>Animals</option>
+        <option>Princes & Princesses</option>
+        <option>Superheroes</option>
+        <option>Space</option>
+        <option>Dinosaurs</option>
+        <option>The Ocean</option>
+        <option>Friendship</option>
+        <option>Funny Story</option>
+    </select>
+
+
+    <label for="storyMood">Story Mood:</label>
+    <select id="storyMood">
+        <option>Calm</option>
+        <option>Adventurous</option>
+        <option>Funny</option>
+        <option>Cozy</option>
+    </select>
+
+
+    <label for="storyRhyme">Should the story rhyme?</label>
+    <select id="storyRhyme">
+        <option>Yes</option>
+        <option>No</option>
+    </select>
+
+
+    <label for="specialRequest">Special Requests:</label>
+    <textarea id="specialRequest" placeholder="Ex: Emma flies to the moon"></textarea>
+
+
+    <label for="storyLength">Story Length:</label>
+    <select id="storyLength">
+        <option>1 page</option>
+        <option>2 pages</option>
+        <option>3–4 pages</option>
+    </select>
+
+
+    <button onclick="generateStory()">Generate Bedtime Story</button>
+
+
+    <div id="storyOutput"></div>
+    <img id="storyImg" alt="Generated story image">
+
+
+</div>
+
+
+<script src="app.js"></script>
+</body>
+</html>

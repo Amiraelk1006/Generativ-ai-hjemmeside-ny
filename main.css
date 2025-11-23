@@ -1,0 +1,77 @@
+body {
+    font-family: "Comic Sans MS", sans-serif;
+    background: #f2f7ff;
+    color: #333;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #4b73ff;
+    font-size: 2.3rem;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+label {
+    font-weight: bold;
+    margin-top: 10px;
+    display: block;
+    color: #4b73ff;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    margin-bottom: 20px;
+    border: 2px solid #aac7ff;
+    border-radius: 10px;
+    font-size: 16px;
+    background: #f7faff;
+}
+
+textarea {
+    height: 80px;
+    resize: none;
+}
+
+button {
+    padding: 14px;
+    background: #4b73ff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 100%;
+}
+
+button:hover {
+    background: #3658d6;
+}
+
+#storyOutput {
+    margin-top: 30px;
+    padding: 20px;
+    background: #eef3ff;
+    border-radius: 10px;
+    white-space: pre-line;
+    font-size: 18px;
+    display: none;
+}
+
+#storyImg {
+    width: 100%;
+    border-radius: 15px;
+    margin-top: 20px;
+    display: none;
+}
