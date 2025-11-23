@@ -2,7 +2,6 @@
 const API_KEY = "";
 
 async function generateStoryWithAI(name, age, theme, mood, rhyme, request, length) {
-
     const prompt = `
 Write a ${length} children's bedtime story.
 
